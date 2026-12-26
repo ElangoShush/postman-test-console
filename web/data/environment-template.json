@@ -1,0 +1,192 @@
+{
+  "name": "NumberVerification v2.0.0 - Template",
+  "values": [
+    {
+      "key": "HOST",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "IS_THREE_LEGGED_TOKEN_SUPPORTED",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "IS_GET_PHONE_NUMBER_IMPLEMENTED",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "IS_VERIFY_PHONE_NUMBER_IMPLEMENTED",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "IS_AUTHCODE_SIGNED_REQUEST_PARAMETER_MANDATORY",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "IS_SCOPELESS_TOKEN_POSSIBLE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "AUTHORIZATION_ENDPOINT",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "TOKEN_ENDPOINT",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_CLIENT_ID",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_JWT_SIGNING_ALGORITHM",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_SCOPE_DPV_PURPOSE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_REDIRECT_URI",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_VALID_PHONENUMBER1",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_VALID_PHONENUMBER2",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "X-CORRELATOR-VALUE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "STATE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "RETRIEVED_AUTH_CODE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "GENERATED_CLIENT_ASSERTION_FOR_AUTHCODE_FLOW",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "ACCESS_TOKEN_MISSING_SCOPE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "ACCESS_TOKEN_VALID_PHONENUMBER1",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "GENERATED_VALID_HASH_PHONENUMBER1",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "GENERATED_VALID_HASH_PHONENUMBER2",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "ACCESS_TOKEN_VERIFY",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "IS_DEVICE_PHONE_NUMBER_SUPPORTED",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_VALID_PHONENUMBER1_TEST",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_PRIVATE_KEY",
+      "value": "",
+      "enabled": true,
+      "type": "secret"
+    },
+    {
+      "key": "INPUT_JWT_KID",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "INPUT_JWT_AUDIENCE",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "X_POP_CONSUMER_ID",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "X_POP_PHONE_HASH",
+      "value": "",
+      "enabled": true,
+      "type": "secret"
+    },
+    {
+      "key": "IP_ADDRESS",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
